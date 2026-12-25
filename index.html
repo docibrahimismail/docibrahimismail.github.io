@@ -96,6 +96,17 @@ nav a:hover,nav a.on{border-color:#2EC4B6}
 .levels button{border:2px solid var(--lv);color:var(--lv)}
 .levels button[aria-pressed=true]{background:var(--lv);color:light-dark(#fff,#062033)}
 
+.warn{border:2px solid var(--red);border-radius:16px;padding:16px 20px;margin-bottom:24px;font-weight:600}
+.warn a{color:var(--red)}
+.book{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px;align-items:start}
+.book form{display:grid;gap:14px}
+.book label{display:grid;gap:4px;font-weight:600}
+.book input,.book select,.book textarea{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;width:100%}
+.book .consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:15px}
+.book .consent input{width:22px;height:22px;flex:none;accent-color:var(--teal)}
+.book .send{background:#1F8F4E;border:0;color:#fff;min-height:50px}
+.lines{list-style:none;display:grid;gap:10px;margin-top:14px}
+
 .flip{background:none;border:0;padding:0;border-radius:20px;perspective:1000px;min-height:190px;text-align:start;color:inherit;font-size:17px}
 .flip:hover{transform:none}
 .flip>span{display:grid;height:100%;transition:transform .7s;transform-style:preserve-3d}
@@ -148,6 +159,7 @@ footer{background:#071E36;color:#D5EEF0;text-align:center;font-size:15px}
 <a href="#worry"><span data-l="ar">امتى تقلق</span><span data-l="en">When to worry</span></a>
 <a href="#services"><span data-l="ar">التخصصات</span><span data-l="en">Services</span></a>
 <a href="#about"><span data-l="ar">عنّي</span><span data-l="en">About</span></a>
+<a href="#contact"><span data-l="ar">احجز</span><span data-l="en">Book</span></a>
 <button id="lang" type="button">English</button>
 <div id="progress"></div>
 </nav>
@@ -164,6 +176,7 @@ footer{background:#071E36;color:#D5EEF0;text-align:center;font-size:15px}
 <div class="cta">
 <a class="btn" href="#today"><span data-l="ar">معلومة النهارده</span><span data-l="en">Today's tip</span></a>
 <a class="btn ghost" href="#body"><span data-l="ar">ابني بيشتكي من إيه؟</span><span data-l="en">What is bothering my child?</span></a>
+<a class="btn ghost" href="#contact"><span data-l="ar">احجز كشف أو استشارة</span><span data-l="en">Book</span></a>
 </div>
 <ul class="tags" dir="ltr"><li>MRCS (England)</li><li>Faculty, RCS England</li><li>ATLS Instructor, ACS</li></ul>
 </div>
@@ -251,6 +264,31 @@ footer{background:#071E36;color:#D5EEF0;text-align:center;font-size:15px}
 </div>
 <h3 class="rv" style="margin-top:34px"><span data-l="ar">من الأبحاث المنشورة</span><span data-l="en">Published research</span></h3>
 <p class="card rv" dir="ltr" lang="en" style="margin-top:12px">Ismail I, Elsherbini R, Elsaied A, Aly K, Sheir H. Laparoscopic vs. open pyloromyotomy in treatment of infantile hypertrophic pyloric stenosis. <i>Frontiers in Pediatrics</i>. 2020;8:426. <a href="https://doi.org/10.3389/fped.2020.00426">doi.org/10.3389/fped.2020.00426</a></p>
+</section>
+
+<section class="wrap alt" id="contact">
+<h2 class="rv"><span data-l="ar">احجز كشف أو استشارة أونلاين</span><span data-l="en">Book a visit or an online consultation</span></h2>
+<p class="sub rv"><span data-l="ar">املا البيانات، وهتتفتح رسالة واتساب جاهزة تبعتها بنفسك.</span><span data-l="en">Fill in the form and a ready WhatsApp message opens for you to send.</span></p>
+<div class="warn rv" role="note">
+<p data-l="ar">⚠️ الاستشارة الأونلاين لا تغني عن الفحص المباشر، ولا تصلح للطوارئ. في أي حالة طارئة توجه فوراً لأقرب مستشفى أو اتصل بالإسعاف <a href="tel:123">123</a>.</p>
+<p data-l="en" lang="en">⚠️ An online consultation does not replace a physical examination and is not for emergencies. In an emergency, go to the nearest hospital or call an ambulance on <a href="tel:123">123</a>.</p>
+</div>
+<div class="book">
+<form class="card rv" id="bookForm">
+<label><span data-l="ar">نوع الحجز</span><span data-l="en">Booking type</span>
+<select name="type"><option value="كشف في العيادة">كشف في العيادة / Clinic visit</option><option value="استشارة أونلاين">استشارة أونلاين / Online consultation</option></select></label>
+<label><span data-l="ar">اسم ولي الأمر</span><span data-l="en">Parent's name</span><input name="parent" required autocomplete="name"></label>
+<label><span data-l="ar">عمر الطفل</span><span data-l="en">Child's age</span><input name="age" required></label>
+<label><span data-l="ar">الشكوى باختصار</span><span data-l="en">The complaint, briefly</span><textarea name="note" rows="3" maxlength="300"></textarea></label>
+<label class="consent"><input type="checkbox" required><span><span data-l="ar">فاهم إن الاستشارة الأونلاين لا تغني عن الفحص، وإن الطوارئ مكانها المستشفى.</span><span data-l="en">I understand that an online consultation does not replace an examination, and emergencies belong in hospital.</span></span></label>
+<button class="send" type="submit"><span data-l="ar">ابعت على واتساب</span><span data-l="en">Send on WhatsApp</span></button>
+<small><span data-l="ar">الموقع مش بيحفظ أي بيانات. من فضلك ما تبعتش صور للطفل إلا لو الدكتور طلبها.</span><span data-l="en">This site stores nothing. Please do not send photos of your child unless the doctor asks.</span></small>
+</form>
+<div class="card rv">
+<h3><span data-l="ar">تواصل معنا</span><span data-l="en">Contact</span></h3>
+<ul class="lines" id="contactLines"></ul>
+</div>
+</div>
 </section>
 
 <footer class="wrap">
@@ -353,6 +391,19 @@ const CHECK=[
 ['أسئلتك مكتوبة','Your questions written down']];
 $('#checks').innerHTML=CHECK.map(([a,e])=>`<label><input type="checkbox"><span>${both(a,e)}</span></label>`).join('');
 $('#checks').onchange=()=>{$('#ready').value=$$('#checks input:checked').length};
+
+/* booking: edit these details only. clinics: ['اسم العيادة','العنوان','المواعيد'] */
+const CONTACT={whatsapp:'201055706605',email:'doc.ibrahimismail@gmail.com',clinics:[]};
+$('#contactLines').innerHTML=[
+`<li>${both('واتساب: ','WhatsApp: ')}<a dir="ltr" href="https://wa.me/${CONTACT.whatsapp}" target="_blank" rel="noopener">+${CONTACT.whatsapp}</a></li>`,
+`<li>${both('الإيميل: ','Email: ')}<a href="mailto:${CONTACT.email}">${CONTACT.email}</a></li>`,
+...CONTACT.clinics.map(([n,a,h])=>`<li><b>${n}</b><br>${a}<br>${h}</li>`),
+CONTACT.clinics.length?'':`<li>${both('عنوان العيادة والمواعيد بيتأكدوا معاك على واتساب.','Clinic address and hours are confirmed with you on WhatsApp.')}</li>`].join('');
+$('#bookForm').onsubmit=e=>{
+  e.preventDefault();const f=new FormData(e.target);
+  const text=`طلب حجز من الموقع\nالنوع: ${f.get('type')}\nولي الأمر: ${f.get('parent')}\nعمر الطفل: ${f.get('age')}\nالشكوى: ${f.get('note')||'-'}`;
+  window.open(`https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(text)}`,'_blank','noopener');
+};
 
 /* motion */
 const count=el=>{if(still)return;const n=+el.dataset.count,t0=performance.now();
