@@ -121,6 +121,9 @@ nav a:hover,nav a.on{border-color:#2EC4B6}
 .check input:checked+span{text-decoration:line-through;color:var(--soft)}
 meter,progress{width:100%;height:12px;accent-color:var(--teal);margin-top:14px}
 
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:32px;align-items:center}
+.pic{display:block;width:100%;height:auto;border-radius:24px;box-shadow:0 18px 40px #00000026}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}.pic{max-width:420px;margin:auto}}
 .alt{background:light-dark(#E6F4F5,#0A2036)}
 footer{background:#071E36;color:#D5EEF0;text-align:center;font-size:15px}
 #top{position:fixed;inset-inline-end:16px;bottom:16px;z-index:15;width:48px;height:48px;border-radius:50%;padding:0;background:var(--teal);color:#fff;border:0;opacity:0;pointer-events:none;transition:opacity .3s}
@@ -171,7 +174,7 @@ footer{background:#071E36;color:#D5EEF0;text-align:center;font-size:15px}
 <div class="wrap hero-in">
 <div>
 <span class="kicker"><span data-l="ar">استشاري جراحة الأطفال</span><span data-l="en" lang="en">Consultant Pediatric Surgeon</span></span>
-<div data-l="ar"><h1>صحة ابنك تستاهل تفهمها صح</h1><p class="lead">أنا د. إبراهيم إسماعيل. بشرح للأهالي ببساطة امتى يطمنوا وامتى يجروا على المستشفى.</p></div>
+<div data-l="ar"><h1>صحة ابنك تستاهل تفهمها صح</h1><p class="lead"><strong>إمتى نقلق.. وإمتى نستنى؟</strong><br>أنا د. إبراهيم إسماعيل. بشرح للأهالي ببساطة امتى يطمنوا وامتى يجروا على المستشفى.</p></div>
 <div data-l="en" lang="en"><h1>Your child's health, explained clearly</h1><p class="lead">I am Dr. Ibrahim Ismail. I help parents know when to relax and when to go to hospital.</p></div>
 <div class="cta">
 <a class="btn" href="#today"><span data-l="ar">معلومة النهارده</span><span data-l="en">Today's tip</span></a>
@@ -244,19 +247,30 @@ footer{background:#071E36;color:#D5EEF0;text-align:center;font-size:15px}
 <section class="wrap" id="services">
 <h2 class="rv"><span data-l="ar">التخصصات</span><span data-l="en">What I treat</span></h2>
 <p class="sub rv"><span data-l="ar">جراحات الأطفال من أول يوم في العمر.</span><span data-l="en">Children's surgery from the first day of life.</span></p>
+<div class="split">
 <div class="grid" id="areas"></div>
+<img class="pic rv" src="scrubs-teddy.jpg" width="900" height="1125" loading="lazy" alt="د. إبراهيم إسماعيل">
+</div>
 </section>
 
 <section class="wrap alt" id="visit">
 <h2 class="rv"><span data-l="ar">جهّز نفسك للكشف</span><span data-l="en">Get ready for the visit</span></h2>
 <p class="sub rv"><span data-l="ar">علّم على اللي جهزته. الاختيارات دي مش بتتحفظ ولا بتتبعت لحد.</span><span data-l="en">Tick what you have ready. Nothing is saved or sent.</span></p>
-<div class="card check rv" style="max-width:640px"><div id="checks"></div><progress id="ready" value="0" max="5"></progress></div>
+<div class="split">
+<div class="card check rv"><div id="checks"></div><progress id="ready" value="0" max="5"></progress></div>
+<img class="pic rv" src="scrubs-ward.jpg" width="900" height="1125" loading="lazy" alt="د. إبراهيم إسماعيل">
+</div>
 </section>
 
 <section class="wrap" id="about">
 <h2 class="rv"><span data-l="ar">عنّي</span><span data-l="en">About me</span></h2>
+<div class="split" style="margin-bottom:30px">
+<div>
 <div data-l="ar" class="sub rv">جراح أطفال بخبرة أكتر من 11 سنة في مصر والسعودية، منها طوارئ الأطفال وحديثي الولادة. حاصل على MRCS وماجستير الجراحة من جامعة المنصورة، وباحث دكتوراه بكلية طب القصر العيني، جامعة القاهرة.</div>
 <div data-l="en" lang="en" class="sub rv">A pediatric surgeon with more than 11 years of experience in Egypt and Saudi Arabia, including neonatal and pediatric emergencies. MRCS, Master's degree in surgery from Mansoura University, and a doctoral (MD) researcher at Kasr Al-Ainy Faculty of Medicine, Cairo University.</div>
+</div>
+<img class="pic rv" src="scrubs-or.jpg" width="900" height="1125" loading="lazy" alt="د. إبراهيم إسماعيل">
+</div>
 <div class="grid">
 <div class="card rv"><div class="badge"><svg class="ic"><use href="#i-cap"/></svg></div><h3 dir="ltr">CCrISP</h3><p data-l="ar">محاضر وعضو هيئة تدريس بالكلية الملكية للجراحين بإنجلترا، في كورس رعاية المريض الجراحي الحرج.</p><p data-l="en" lang="en">Instructor and faculty member, Royal College of Surgeons of England, on the Care of the Critically Ill Surgical Patient course.</p></div>
 <div class="card rv"><div class="badge"><svg class="ic"><use href="#i-shield"/></svg></div><h3 dir="ltr">ATLS</h3><p data-l="ar">مدرّب معتمد في كورس الكلية الأمريكية للجراحين للتعامل مع المصابين.</p><p data-l="en" lang="en">Instructor, American College of Surgeons Advanced Trauma Life Support.</p></div>
