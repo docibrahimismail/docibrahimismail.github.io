@@ -131,6 +131,27 @@ footer{background:#071E36;color:#D5EEF0;text-align:center;font-size:15px}
 .js .rv{opacity:0;transform:translateY(34px);transition:opacity .7s,transform .7s}
 .js .rv.in{opacity:1;transform:none}
 
+.c-hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:center;background:linear-gradient(135deg,#0B3A5B,#0C6F78);color:#fff;border-radius:28px;padding:clamp(22px,4vw,46px);box-shadow:0 22px 50px #0003}
+.c-hero p{font-size:19px;margin:10px 0 20px}
+.party{width:100%;max-width:340px;justify-self:center}
+.party g,.party path,.party circle{transform-box:fill-box;transform-origin:center}
+.bal{animation:drift 5s ease-in-out infinite}.b2{animation-delay:1.3s}.b3{animation-delay:2.6s}
+.kid{animation:hop 2.4s ease-in-out infinite}
+.wave{animation:drift 1.2s ease-in-out infinite}
+.eyes{animation:blink 4s infinite}
+.star{animation:beat 1.8s infinite}.s2{animation-delay:.6s}.s3{animation-delay:1.2s}
+.c-title{font-size:26px;margin:38px 0 14px}
+figure{text-align:center}figcaption{font-size:12px;color:var(--soft);margin-top:8px}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px}
+.steps li{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--teal);border-radius:18px;padding:18px;text-align:center}
+.steps b{display:block;font-size:36px;animation:drift 4s ease-in-out infinite}
+.pick{border:2px solid var(--teal)}
+.circ ul:not(.steps){padding-inline-start:22px}
+.note{margin:22px 0 12px;font-weight:600}
+.refs summary{cursor:pointer;color:var(--teal);font-weight:600}
+@media(max-width:760px){.c-hero{grid-template-columns:minmax(0,1fr)}}
+@keyframes hop{50%{transform:translateY(-9px)}}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
 @keyframes beat{0%,40%,100%{transform:scale(1)}15%{transform:scale(1.25)}28%{transform:scale(1.08)}}
 @keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
 @keyframes drift{50%{transform:translateY(-22px) rotate(10deg)}}
@@ -158,6 +179,7 @@ footer{background:#071E36;color:#D5EEF0;text-align:center;font-size:15px}
 <nav>
 <a class="brand" href="#home"><svg class="ic"><use href="#i-heart"/></svg><span data-l="ar">د. إبراهيم إسماعيل</span><span data-l="en" lang="en">Dr. Ibrahim Ismail</span></a>
 <a href="#today"><span data-l="ar">معلومة النهارده</span><span data-l="en">Today's tip</span></a>
+<a href="#circ"><span data-l="ar">الطهارة</span><span data-l="en">Circumcision</span></a>
 <a href="#body"><span data-l="ar">فين المشكلة؟</span><span data-l="en">Body map</span></a>
 <a href="#worry"><span data-l="ar">امتى تقلق</span><span data-l="en">When to worry</span></a>
 <a href="#services"><span data-l="ar">التخصصات</span><span data-l="en">Services</span></a>
@@ -206,6 +228,56 @@ footer{background:#071E36;color:#D5EEF0;text-align:center;font-size:15px}
 <button type="button" id="share"><span data-l="ar">شاركها</span><span data-l="en">Share</span></button>
 </div>
 </div>
+</section>
+
+<section class="wrap circ" id="circ">
+<div class="c-hero rv">
+<div>
+<span class="kicker"><span data-l="ar">طهارة الأولاد</span><span data-l="en" lang="en">Boys' circumcision</span></span>
+<h2><span data-l="ar">طهارة ابنك.. فرحة من غير قلق</span><span data-l="en">A happy day without the worry</span></h2>
+<p data-l="ar">عارف إن قلبك بيبقى مع ابنك في اليوم ده. عشان كده معايا الطهارة <strong>سهلة وهادية</strong>، بإيد جراح أطفال وبجهاز <strong>الجومكو</strong>.</p>
+<p data-l="en" lang="en">I know how you feel on this day. With me it is <strong>calm and simple</strong>, done by a pediatric surgeon using the <strong>Gomco clamp</strong>.</p>
+<a class="btn" href="#contact" data-book><span data-l="ar">احجز طهارة ابنك</span><span data-l="en">Book now</span></a>
+</div>
+<svg class="party" viewBox="0 0 320 300" role="img" aria-label="رسم كرتوني لطفل فرحان ببلالين">
+<g class="bal b1"><path d="M62 118q14 50 40 90" fill="none" stroke="#fff" stroke-width="1.5"/><ellipse cx="58" cy="80" rx="30" ry="38" fill="#FF8A65"/><ellipse cx="48" cy="66" rx="7" ry="11" fill="#fff" opacity=".45"/></g>
+<g class="bal b2"><path d="M262 104q-10 60-44 104" fill="none" stroke="#fff" stroke-width="1.5"/><ellipse cx="264" cy="66" rx="30" ry="38" fill="#FFD166"/><ellipse cx="254" cy="52" rx="7" ry="11" fill="#fff" opacity=".45"/></g>
+<g class="bal b3"><path d="M218 82q-8 60-18 100" fill="none" stroke="#fff" stroke-width="1.5"/><ellipse cx="218" cy="46" rx="25" ry="32" fill="#2EC4B6"/></g>
+<g class="kid">
+<ellipse cx="160" cy="232" rx="56" ry="52" fill="#fff"/>
+<circle cx="118" cy="226" r="14" fill="#F6C9A8"/><circle class="wave" cx="204" cy="206" r="14" fill="#F6C9A8"/>
+<ellipse cx="134" cy="278" rx="24" ry="14" fill="#2EC4B6"/><ellipse cx="186" cy="278" rx="24" ry="14" fill="#2EC4B6"/>
+<circle cx="160" cy="150" r="54" fill="#F6C9A8"/>
+<path d="M112 126q48-52 96 0q-48-18-96 0z" fill="#fff"/><path d="M112 126q48-60 96 0" fill="#fff"/><circle cx="160" cy="84" r="10" fill="#FFD166"/>
+<g class="eyes"><circle cx="142" cy="152" r="5" fill="#0B2E4F"/><circle cx="178" cy="152" r="5" fill="#0B2E4F"/></g>
+<circle cx="126" cy="168" r="8" fill="#FF8A65" opacity=".5"/><circle cx="194" cy="168" r="8" fill="#FF8A65" opacity=".5"/>
+<path d="M142 172q18 20 36 0" fill="none" stroke="#0B2E4F" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g fill="#FFD166"><path class="star" d="M34 190l5 11 12 2-9 8 2 12-10-6-10 6 2-12-9-8 12-2z"/><path class="star s2" d="M284 172l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z"/><path class="star s3" d="M128 26l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z"/></g>
+</svg>
+</div>
+
+<h3 class="c-title rv"><span data-l="ar">ليه الأهالي يطمنوا معايا؟</span><span data-l="en">Why parents feel at ease</span></h3>
+<div class="split">
+<div class="grid">
+<div class="card rv"><h3>👨‍⚕️ <span data-l="ar">جراح أطفال بنفسه</span><span data-l="en">A pediatric surgeon</span></h3><p><span data-l="ar">ابنك في إيد متخصصة في الأطفال من أول الكشف.</span><span data-l="en">Your son is in specialist hands from the start.</span></p></div>
+<div class="card rv"><h3>🛡️ <span data-l="ar">حماية لابنك</span><span data-l="en">Built-in protection</span></h3><p><span data-l="ar">الجومكو فيه غطا صغير أملس بيحمي رأس العضو طول الوقت.</span><span data-l="en">A small smooth cap protects the tip throughout.</span></p></div>
+<div class="card rv"><h3>✨ <span data-l="ar">شكل مظبوط وجميل</span><span data-l="en">A neat result</span></h3><p><span data-l="ar">حرف متساوي ونضيف، وغالباً من غير غرز.</span><span data-l="en">A clean, even edge, usually without stitches.</span></p></div>
+<div class="card rv"><h3>🏠 <span data-l="ar">تروّحوا مرتاحين</span><span data-l="en">Easy at home</span></h3><p><span data-l="ar">مفيش حلقة متعلقة ولا كي كهربائي، والعناية في البيت بسيطة.</span><span data-l="en">No ring left behind, no electric cautery, simple home care.</span></p></div>
+</div>
+<figure class="rv"><img class="pic" src="gomco.jpg" width="960" height="744" loading="lazy" alt="جهاز الجومكو للطهارة"><figcaption><strong><span data-l="ar">جهاز الجومكو</span><span data-l="en">The Gomco clamp</span></strong><br><span dir="ltr" lang="en">Photo: Dan Bollinger, <a href="https://commons.wikimedia.org/wiki/File:Circumcision_instrument_on_gray_background_-_Gomco_clamp.jpg" target="_blank" rel="noopener">Wikimedia</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></span></figcaption></figure>
+</div>
+
+<h3 class="c-title rv"><span data-l="ar">يوم الطهارة معايا ماشي إزاي؟</span><span data-l="en">How the day goes</span></h3>
+<ol class="steps rv">
+<li><b>🤗</b><span data-l="ar"><strong>نطمن الأول</strong><br>بكشف على ابنك وأسمع كل أسئلتكم.</span><span data-l="en"><strong>Check</strong><br>I examine him and answer your questions.</span></li>
+<li><b>😌</b><span data-l="ar"><strong>تخدير موضعي</strong><br>عشان البطل يبقى مرتاح.</span><span data-l="en"><strong>Numbing</strong><br>So our little hero is comfortable.</span></li>
+<li><b>⭐</b><span data-l="ar"><strong>الطهارة</strong><br>بالجومكو وأدوات معقمة.</span><span data-l="en"><strong>Procedure</strong><br>Gomco and sterile tools.</span></li>
+<li><b>🎈</b><span data-l="ar"><strong>مبروك!</strong><br>تاخدوا تعليمات سهلة، وأنا معاكم للمتابعة.</span><span data-l="en"><strong>Done!</strong><br>Simple instructions and follow-up.</span></li>
+</ol>
+
+<p class="note rv"><span data-l="ar">💚 بعد الطهارة، لو شفت نزيف مستمر أو سخونية أو ابنك ما عملش بيبي، كلمني على طول.</span><span data-l="en">💚 Call me right away for ongoing bleeding, fever, or if he does not pass urine.</span></p>
+<a class="btn rv" href="#contact" data-book><span data-l="ar">احجز دلوقتي على واتساب</span><span data-l="en">Book on WhatsApp</span></a>
 </section>
 
 <section class="wrap alt" id="body">
@@ -290,7 +362,7 @@ footer{background:#071E36;color:#D5EEF0;text-align:center;font-size:15px}
 <div class="book">
 <form class="card rv" id="bookForm">
 <label><span data-l="ar">نوع الحجز</span><span data-l="en">Booking type</span>
-<select name="type"><option value="كشف في العيادة">كشف في العيادة / Clinic visit</option><option value="استشارة أونلاين">استشارة أونلاين / Online consultation</option></select></label>
+<select name="type"><option value="طهارة (ختان ذكور)">طهارة الأولاد / Circumcision</option><option value="كشف في العيادة" selected>كشف في العيادة / Clinic visit</option><option value="استشارة أونلاين">استشارة أونلاين / Online consultation</option></select></label>
 <label><span data-l="ar">اسم ولي الأمر</span><span data-l="en">Parent's name</span><input name="parent" required autocomplete="name"></label>
 <label><span data-l="ar">عمر الطفل</span><span data-l="en">Child's age</span><input name="age" required></label>
 <label><span data-l="ar">الشكوى باختصار</span><span data-l="en">The complaint, briefly</span><textarea name="note" rows="3" maxlength="300"></textarea></label>
@@ -418,6 +490,9 @@ $('#bookForm').onsubmit=e=>{
   const text=`طلب حجز من الموقع\nالنوع: ${f.get('type')}\nولي الأمر: ${f.get('parent')}\nعمر الطفل: ${f.get('age')}\nالشكوى: ${f.get('note')||'-'}`;
   window.open(`https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(text)}`,'_blank','noopener');
 };
+
+/* circumcision booking button preselects the type */
+$$('[data-book]').forEach(b=>b.addEventListener('click',()=>{$('#bookForm select').selectedIndex=0}));
 
 /* motion */
 const count=el=>{if(still)return;const n=+el.dataset.count,t0=performance.now();
