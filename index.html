@@ -222,9 +222,9 @@ figure{text-align:center}figcaption{font-size:12px;color:var(--soft);margin-top:
 </header>
 
 <div class="stats">
-<div class="stat rv"><b dir="ltr"><span data-count="11">11</span>+</b><span data-l="ar">سنة خبرة في مصر وخارجها</span><span data-l="en" lang="en">years of experience in Egypt and abroad</span></div>
-<div class="stat rv"><b dir="ltr">ATLS · CCrISP</b><span data-l="ar">بيدرّس للأطباء</span><span data-l="en" lang="en">courses taught to doctors</span></div>
-<div class="stat rv"><b><span data-count="17" id="tipCount">17</span></b><span data-l="ar">معلومة موثقة بمراجع للأهالي</span><span data-l="en" lang="en">referenced tips for parents</span></div>
+<div class="stat rv"><b><span data-l="ar">أكتر من 11 سنة</span><span data-l="en" lang="en">Over 11 years</span></b><span data-l="ar">خبرة في مصر وخارجها</span><span data-l="en" lang="en">of experience in Egypt and abroad</span></div>
+<div class="stat rv"><b><span data-l="ar">كورسات متعددة</span><span data-l="en" lang="en">Multiple courses</span></b><span data-l="ar">بيدرّس للأطباء، من ضمنها ATLS وCCrISP</span><span data-l="en" lang="en">taught to doctors, including ATLS and CCrISP</span></div>
+<div class="stat rv"><b><span data-l="ar">معلومات</span><span data-l="en" lang="en">Tips</span></b><span data-l="ar">موثقة بمراجع للأهالي</span><span data-l="en" lang="en">for parents, with references</span></div>
 </div>
 
 <section class="wrap" id="today">
@@ -437,8 +437,6 @@ $('#share').onclick=async()=>{
   try{if(navigator.share)await navigator.share({text});else{await navigator.clipboard.writeText(text);$('#share').innerHTML=both('اتنسخت ✓','Copied ✓')}}catch(e){}
 };
 showTip();
-if(T.length){$('#tipCount').dataset.count=T.length;$('#tipCount').textContent=T.length}
-
 /* body map: tips are matched by their English title */
 const AREAS=[
 ['الرأس','Head',120,52,['Head knock: when to worry']],
